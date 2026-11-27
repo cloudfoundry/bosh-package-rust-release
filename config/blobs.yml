@@ -1,6 +1,6 @@
-rust-1.100.0-aarch64-unknown-linux-gnu.tar.gz:
-  size: 348310107
-  sha: sha256:95dabd6b3a6c7114646e067a36f512cbbf03eb09bec8b0dbef454aa2c721c364
-rust-1.100.0-x86_64-unknown-linux-gnu.tar.gz:
-  size: 400386479
-  sha: sha256:5fb0a7fff979867975f375e23687d265254ffc4129325351bb611c209519cd0b
+rust-1.100.1-aarch64-unknown-linux-gnu.tar.gz:
+  size: 348284952
+  sha: sha256:f86f656ac30e656a306e3af48b8333fe9e9616454301714358c05a91dfd2754e
+rust-1.100.1-x86_64-unknown-linux-gnu.tar.gz:
+  size: 400381102
+  sha: sha256:0b9af2dbe8d25733adcaac2da452fbe3e43cf4300255102d20d4d1c2e386935d
